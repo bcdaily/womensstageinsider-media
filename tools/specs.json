@@ -1,0 +1,162 @@
+[
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-28/portugal-masters-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 11,
+  "c1": [
+   255,
+   170,
+   70
+  ],
+  "c2": [
+   190,
+   40,
+   60
+  ],
+  "headline": [
+   "MASTERS QUEENS",
+   "CROWNED"
+  ],
+  "accent": "PORTUGAL MASTERS PRO \u00b7 WOMEN'S 40+",
+  "support": "CARCAVELOS \u00b7 NOV 22 \u00b7 FIVE TITLES DECIDED",
+  "top": 0.27
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-28/hawaii-masters-bikini-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 22,
+  "c1": [
+   255,
+   140,
+   90
+  ],
+  "c2": [
+   30,
+   170,
+   190
+  ],
+  "headline": [
+   "SHE TOOK",
+   "HAWAII"
+  ],
+  "accent": "HAWAIIAN CLASSIC MASTERS PRO",
+  "support": "BIKINI 40+ \u00b7 HONOLULU \u00b7 NOV 21",
+  "top": 0.21
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-28/hardest-prep-poll-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 33,
+  "c1": [
+   240,
+   190,
+   90
+  ],
+  "c2": [
+   150,
+   60,
+   200
+  ],
+  "headline": [
+   "WHICH PREP",
+   "IS HARDEST?"
+  ],
+  "accent": "BIKINI \u00b7 WELLNESS \u00b7 FIGURE \u00b7 PHYSIQUE",
+  "support": "VOTE A, B, C OR D IN THE COMMENTS",
+  "top": 0.25
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-28/portugal-masters-story-1.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 44,
+  "c1": [
+   255,
+   170,
+   70
+  ],
+  "c2": [
+   190,
+   40,
+   60
+  ],
+  "headline": [
+   "MASTERS",
+   "QUEENS",
+   "CROWNED"
+  ],
+  "accent": "PORTUGAL MASTERS PRO \u00b7 40+",
+  "top": 0.12,
+  "list": [
+   "FIGURE \u00b7 JESSICA LAGHETTO",
+   "BIKINI \u00b7 KATERYNA SPIEVAKOVA",
+   "PHYSIQUE \u00b7 VIOLETA OSTRBENK",
+   "WELLNESS \u00b7 ARAS SHIWAN",
+   "BODYBUILDING \u00b7 ANNA TERZO"
+  ],
+  "support": "CARCAVELOS, PORTUGAL \u00b7 NOV 22"
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-28/portugal-masters-story-poll.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 55,
+  "c1": [
+   255,
+   170,
+   70
+  ],
+  "c2": [
+   190,
+   40,
+   60
+  ],
+  "headline": [
+   "DEEPEST",
+   "40+ CLASS?"
+  ],
+  "accent": "MASTERS 40+ \u00b7 YOUR CALL",
+  "support": "VOTE BELOW",
+  "top": 0.12,
+  "blank": 1
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-28/reel-poll-story.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 66,
+  "c1": [
+   240,
+   190,
+   90
+  ],
+  "c2": [
+   150,
+   60,
+   200
+  ],
+  "headline": [
+   "WHAT WINS",
+   "SHOWS?"
+  ],
+  "accent": "CONDITIONING OR PRESENTATION",
+  "support": "TAP YOUR PICK",
+  "top": 0.12,
+  "blank": 1
+ }
+]

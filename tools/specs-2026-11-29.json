@@ -1,0 +1,214 @@
+[
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-29/hangzhou-pro-cards-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 101,
+  "c1": [
+   255,
+   90,
+   70
+  ],
+  "c2": [
+   255,
+   190,
+   80
+  ],
+  "headline": [
+   "FOUR NEW",
+   "PRO CARDS"
+  ],
+  "accent": "NATURAL PRO QUALIFIER · HANGZHOU, CHINA",
+  "support": "NOV 28 · FIGURE · BIKINI · WELLNESS · FIT MODEL",
+  "top": 0.22
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-29/texas-entries-open-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 202,
+  "c1": [
+   255,
+   150,
+   50
+  ],
+  "c2": [
+   40,
+   110,
+   220
+  ],
+  "headline": [
+   "ENTRIES OPEN",
+   "IN TEXAS"
+  ],
+  "accent": "RONNIE COLEMAN CLASSIC · FORT WORTH, TX",
+  "support": "APRIL 3, 2027 · NPC NATIONAL QUALIFIER",
+  "top": 0.22
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-29/offseason-poll-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 303,
+  "c1": [
+   90,
+   220,
+   200
+  ],
+  "c2": [
+   170,
+   70,
+   220
+  ],
+  "headline": [
+   "WHAT'S YOUR",
+   "OFFSEASON MOVE?"
+  ],
+  "accent": "SHOW SEASON IS WRAPPING UP",
+  "support": "VOTE A, B, C OR D IN THE COMMENTS",
+  "top": 0.24
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-29/hangzhou-story-1.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 404,
+  "c1": [
+   255,
+   90,
+   70
+  ],
+  "c2": [
+   255,
+   190,
+   80
+  ],
+  "headline": [
+   "FOUR NEW",
+   "PRO CARDS"
+  ],
+  "accent": "HANGZHOU, CHINA · NOV 28",
+  "top": 0.12,
+  "list": [
+   "FIGURE · SHIHAN ZHENG",
+   "BIKINI · SHANLIN YI",
+   "WELLNESS · QIAOLI ZOHA",
+   "FIT MODEL · JIAQI WANG"
+  ],
+  "support": "NATURAL PRO QUALIFIER"
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-29/hangzhou-story-quiz.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 505,
+  "c1": [
+   255,
+   90,
+   70
+  ],
+  "c2": [
+   255,
+   190,
+   80
+  ],
+  "headline": [
+   "HOW MANY",
+   "CARDS?"
+  ],
+  "accent": "WOMEN'S PRO CARDS · HANGZHOU",
+  "support": "NOV 28 · TAP YOUR ANSWER BELOW",
+  "top": 0.12
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-29/texas-story-1.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 606,
+  "c1": [
+   255,
+   150,
+   50
+  ],
+  "c2": [
+   40,
+   110,
+   220
+  ],
+  "headline": [
+   "ENTRIES OPEN",
+   "IN TEXAS"
+  ],
+  "accent": "RONNIE COLEMAN CLASSIC 2027",
+  "top": 0.12,
+  "list": [
+   "FORT WORTH, TX · APRIL 3, 2027",
+   "BIKINI · WELLNESS · FIGURE",
+   "WOMEN'S PHYSIQUE · FITNESS",
+   "WOMEN'S BODYBUILDING · MASTERS"
+  ],
+  "support": "NPC SANCTIONED · ENTRIES NOW OPEN"
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-29/texas-story-quiz.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 707,
+  "c1": [
+   255,
+   150,
+   50
+  ],
+  "c2": [
+   40,
+   110,
+   220
+  ],
+  "headline": [
+   "ARE YOU",
+   "IN?"
+  ],
+  "accent": "APRIL 3, 2027 · FORT WORTH, TX",
+  "support": "VOTE BELOW",
+  "top": 0.12
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-29/reel-poll-story.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 808,
+  "c1": [
+   90,
+   220,
+   200
+  ],
+  "c2": [
+   170,
+   70,
+   220
+  ],
+  "headline": [
+   "NATURAL",
+   "OR OPEN?"
+  ],
+  "accent": "WHICH STAGE WOULD YOU CHOOSE?",
+  "support": "TAP YOUR PICK",
+  "top": 0.12
+ }
+]

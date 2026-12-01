@@ -1,0 +1,214 @@
+[
+ {
+  "out": "/workspace/womensstageinsider-media/2026-12-01/masters-qualified-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 1201,
+  "c1": [
+   255,
+   190,
+   60
+  ],
+  "c2": [
+   200,
+   60,
+   40
+  ],
+  "headline": [
+   "THEY'RE IN"
+  ],
+  "accent": "MASTERS OLYMPIA · IRVING, TX",
+  "support": "40+ CHAMPS ADDED · JULY 22-24, 2027",
+  "top": 0.28
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-12-01/nationals-countdown-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 1202,
+  "c1": [
+   60,
+   140,
+   255
+  ],
+  "c2": [
+   230,
+   60,
+   70
+  ],
+  "headline": [
+   "10 DAYS",
+   "OUT"
+  ],
+  "accent": "NPC NATIONALS · IRVING, TX",
+  "support": "DEC 11-12 · ENTRIES CLOSE DEC 9",
+  "top": 0.2
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-12-01/battle-of-the-bay-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 1203,
+  "c1": [
+   255,
+   110,
+   170
+  ],
+  "c2": [
+   90,
+   200,
+   230
+  ],
+  "headline": [
+   "TICKET ON",
+   "THE LINE"
+  ],
+  "accent": "BATTLE OF THE BAY PRO · DEC 5",
+  "support": "BIKINI 40+ WINNER HEADS TO IRVING, TX",
+  "top": 0.2
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-12-01/where-is-it-won-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 1204,
+  "c1": [
+   150,
+   90,
+   255
+  ],
+  "c2": [
+   255,
+   170,
+   60
+  ],
+  "headline": [
+   "WHERE IS",
+   "IT WON?"
+  ],
+  "accent": "PREJUDGING OR FINALS?",
+  "support": "VOTE IN THE COMMENTS",
+  "top": 0.2
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-12-01/masters-story-1.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 1205,
+  "c1": [
+   255,
+   190,
+   60
+  ],
+  "c2": [
+   200,
+   60,
+   40
+  ],
+  "headline": [
+   "THEY'RE IN"
+  ],
+  "accent": "MASTERS OLYMPIA · IRVING, TX",
+  "top": 0.12,
+  "list": [
+   "FIGURE · JESSICA LAGHETTO",
+   "BIKINI · KATERYNA SPIEVAKOVA",
+   "BIKINI · LAURA LEE MUSSON",
+   "PHYSIQUE · VIOLETA OSTRBENK",
+   "WELLNESS · ARAS SHIWAN",
+   "BODYBUILDING · ANNA TERZO"
+  ],
+  "support": "NOW ON THE OFFICIAL QUALIFIED LIST"
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-12-01/masters-quiz-story.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 1206,
+  "c1": [
+   255,
+   190,
+   60
+  ],
+  "c2": [
+   200,
+   60,
+   40
+  ],
+  "headline": [
+   "NAME HER",
+   "DIVISION"
+  ],
+  "accent": "MASTERS OLYMPIA · IRVING, TX",
+  "support": "TAP YOUR ANSWER BELOW",
+  "top": 0.12
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-12-01/nationals-story-1.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 1207,
+  "c1": [
+   60,
+   140,
+   255
+  ],
+  "c2": [
+   230,
+   60,
+   70
+  ],
+  "headline": [
+   "10 DAYS",
+   "OUT"
+  ],
+  "accent": "NPC NATIONALS · IRVING, TX",
+  "top": 0.12,
+  "list": [
+   "DEC 11-12 · IRVING CONVENTION CENTER",
+   "CHECK-IN THURSDAY, DEC 10",
+   "ONLINE ENTRIES CLOSE DEC 9",
+   "NEARLY 100 PRO CARDS ON OFFER"
+  ],
+  "support": "ARE YOU STEPPING ON STAGE?"
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-12-01/where-is-it-won-poll-story.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 1208,
+  "c1": [
+   150,
+   90,
+   255
+  ],
+  "c2": [
+   255,
+   170,
+   60
+  ],
+  "headline": [
+   "WHERE IS",
+   "IT WON?"
+  ],
+  "accent": "PREJUDGING OR FINALS?",
+  "support": "VOTE BELOW",
+  "top": 0.12
+ }
+]

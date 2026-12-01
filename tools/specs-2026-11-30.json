@@ -1,0 +1,189 @@
+[
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-30/spain-pro-cards-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 111,
+  "c1": [
+   255,
+   170,
+   40
+  ],
+  "c2": [
+   220,
+   40,
+   60
+  ],
+  "headline": [
+   "NEW PROS",
+   "IN SPAIN"
+  ],
+  "accent": "PRO QUALIFIER \u00b7 ALICANTE, SPAIN",
+  "support": "NOV 29 \u00b7 FIGURE \u00b7 BIKINI \u00b7 WELLNESS \u00b7 FIT MODEL",
+  "top": 0.22
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-30/escandar-two-wins-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 222,
+  "c1": [
+   255,
+   120,
+   170
+  ],
+  "c2": [
+   255,
+   200,
+   90
+  ],
+  "headline": [
+   "TWO WINS",
+   "NINE DAYS"
+  ],
+  "accent": "IVANNA ESCANDAR \u00b7 BIKINI",
+  "support": "MADRID NOV 20 \u00b7 ALICANTE NOV 29",
+  "top": 0.22
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-30/hangzhou-natural-pro-post.jpg",
+  "size": [
+   1080,
+   1080
+  ],
+  "seed": 333,
+  "c1": [
+   80,
+   200,
+   140
+  ],
+  "c2": [
+   230,
+   190,
+   80
+  ],
+  "headline": [
+   "NATURAL PRO",
+   "CHAMPIONS"
+  ],
+  "accent": "HANGZHOU, CHINA \u00b7 NOV 29",
+  "support": "BIKINI: ALUM CHEUNG \u00b7 FIT MODEL: YAOHUAN LI",
+  "top": 0.22
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-30/spain-story-1.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 444,
+  "c1": [
+   255,
+   170,
+   40
+  ],
+  "c2": [
+   220,
+   40,
+   60
+  ],
+  "headline": [
+   "NEW PROS",
+   "IN SPAIN"
+  ],
+  "accent": "ALICANTE, SPAIN \u00b7 NOV 29",
+  "top": 0.12,
+  "list": [
+   "FIGURE \u00b7 ISABEL MARQUEZ SANCHEZ",
+   "BIKINI \u00b7 ELEANOR LEE",
+   "WELLNESS \u00b7 GEANINA HEASCU",
+   "FIT MODEL \u00b7 FLEUR FLORIN"
+  ],
+  "support": "FOUR NEW WOMEN'S PRO CARDS"
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-30/spain-story-quiz.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 555,
+  "c1": [
+   255,
+   170,
+   40
+  ],
+  "c2": [
+   220,
+   40,
+   60
+  ],
+  "headline": [
+   "GUESS THE",
+   "DIVISION"
+  ],
+  "accent": "ALICANTE PRO CARDS \u00b7 NOV 29",
+  "support": "TAP YOUR ANSWER BELOW",
+  "top": 0.12
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-30/escandar-story-1.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 666,
+  "c1": [
+   255,
+   120,
+   170
+  ],
+  "c2": [
+   255,
+   200,
+   90
+  ],
+  "headline": [
+   "TWO WINS",
+   "NINE DAYS"
+  ],
+  "accent": "IVANNA ESCANDAR \u00b7 BIKINI",
+  "top": 0.12,
+  "list": [
+   "NOV 20 \u00b7 SPANISH GRAND PRIX PRO",
+   "MADRID, SPAIN",
+   "NOV 29 \u00b7 BIGMAN WEEKEND PRO",
+   "ALICANTE, SPAIN"
+  ],
+  "support": "BACK-TO-BACK PRO WINS"
+ },
+ {
+  "out": "/workspace/womensstageinsider-media/2026-11-30/back-to-back-poll-story.jpg",
+  "size": [
+   1080,
+   1920
+  ],
+  "seed": 777,
+  "c1": [
+   120,
+   90,
+   255
+  ],
+  "c2": [
+   255,
+   120,
+   170
+  ],
+  "headline": [
+   "BACK TO",
+   "BACK?"
+  ],
+  "accent": "TWO PRO SHOWS IN NINE DAYS",
+  "support": "VOTE BELOW",
+  "top": 0.12
+ }
+]
